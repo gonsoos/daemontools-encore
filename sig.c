@@ -12,5 +12,5 @@ int sig_pipe = SIGPIPE;
 int sig_term = SIGTERM;
 int sig_ttystop = SIGTSTP;
 
-void (*sig_defaulthandler)() = SIG_DFL;
-void (*sig_ignorehandler)() = SIG_IGN;
+void (*sig_defaulthandler)(int) = SIG_DFL;
+void (*sig_ignorehandler)(int) = SIG_IGN;
